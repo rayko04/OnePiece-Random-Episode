@@ -1,7 +1,7 @@
 #include <iostream>
 #include <curl/curl.h>
 #include <string>
-#include "json.hpp"
+#include "../json/json.hpp"
 
 using json = nlohmann::json;
 
