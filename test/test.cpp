@@ -44,7 +44,7 @@ int get_req()
     std::string response{};
 
     //Each page gives data of 100eps max
-    if(!fetch_page(1, response))    
+    if(!fetch_page(12, response))    
     {
         std::cerr << "Request Failed on Page 1\n";
         return 1;
@@ -54,7 +54,7 @@ int get_req()
     json first{json::parse(response)};
     int lastPage{first[0]["pagination"]["last_visible_page"]};
 //    std::cout << lastPage;
-//    std::cout << first.dump(2) <<std::endl;
+    std::cout << first.dump(2) <<std::endl;
 
     if(!fetch_page(lastPage, response))    
     {
